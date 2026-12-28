@@ -1,0 +1,334 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 8 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+null
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:252210028@nitdelhi.ac.in)
+>> /Border [ 0 0 0 ] /Rect [ 39 776.8898 151.2969 788.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/uddiGitHub)
+>> /Border [ 0 0 0 ] /Rect [ 243.0 776.8898 341.6587 788.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://linkedin.com/in/uddipta-deka)
+>> /Border [ 0 0 0 ] /Rect [ 433.3572 776.8898 556.2756 788.8898 ] /Subtype /Link /Type /Annot
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+9 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R ] /Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+10 0 obj
+<<
+/PageMode /UseNone /Pages 12 0 R /Type /Catalog
+>>
+endobj
+11 0 obj
+<<
+/Author (Uddipta Deka) /CreationDate (D:20261221160719+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261221160719+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (Uddipta Deka | Resume) /Trapped /False
+>>
+endobj
+12 0 obj
+<<
+/Count 1 /Kids [ 9 0 R ] /Type /Pages
+>>
+endobj
+13 0 obj
+<< /Length 10030 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+.078431 .180392 .313725 rg
+BT /F2 25 Tf 30 TL ET
+BT 1 0 0 1 39 796.8898 Tm (Uddipta Deka) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.7 Tf 11.64 TL ET
+.086275 .356863 .509804 rg
+BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 39 778.8898 Tm (252210028@nitdelhi.ac.in) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 243.0 778.8898 Tm (github.com/uddiGitHub) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 433.3572 778.8898 Tm (linkedin.com/in/uddipta-deka) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 39 757.8898 Tm (M.Tech student at NIT Delhi building streaming pipelines for enterprise access reviews at STMicroelectronics.) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 39 744.6898 Tm (Developed a semantic search API for 5,000+ research papers.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 39 716.4898 Tm (Technical Skills) Tj T* ET
+.580392 .713725 .780392 RG
+.5 w
+n 39 712.4898 m 556.2756 712.4898 l S
+.078431 .180392 .313725 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 39 698.4898 Tm (Programming) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 114.01 698.4898 Tm (Python, SQL, C, C++, object-oriented programming, data structures and algorithms) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 39 685.4898 Tm (AI and retrieval) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 121.25 685.4898 Tm (Sentence-BERT \(SBERT\), SciBERT, embeddings, FAISS, cosine similarity, semantic search) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 39 672.4898 Tm (Backend and systems) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 154.04 672.4898 Tm (FastAPI, REST APIs, Linux, operating systems, multithreading, sockets, Git, Docker) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 39 659.4898 Tm (Data and cloud) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 120.68 659.4898 Tm (PySpark, Kafka, Databricks, Azure, MuleSoft, MySQL, MongoDB, Cassandra, Pandas, NumPy) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 39 631.4898 Tm (Experience) Tj T* ET
+.580392 .713725 .780392 RG
+.5 w
+n 39 627.4898 m 556.2756 627.4898 l S
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 613.4898 Tm (STMicroelectronics) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 472.3051 613.4898 Tm (Aug 2026 \226 Present) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 39 599.9898 Tm (Data Engineer Intern) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 430.1271 599.9898 Tm (Greater Noida, Uttar Pradesh) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 585.9898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 585.9898 Tm (Build MuleSoft integrations that collect user accounts and permissions from enterprise systems and publish) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 572.7898 Tm (access data to Confluent Kafka topics.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 557.5898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 557.5898 Tm (Process Kafka events in Databricks to report which users can access each system, helping teams review) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 544.3898 Tm (permissions and prepare for audits.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 529.1898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 529.1898 Tm (Deploy and run the reporting pipeline on Microsoft Azure.) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 506.9898 Tm (National Institute of Electronics and Information Technology \(NIELIT\)) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 465.9591 506.9898 Tm (Aug 2024 \226 Jan 2025) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 39 493.4898 Tm (Work-Based Learning Intern) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 480.2664 493.4898 Tm (Guwahati, Assam) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 479.4898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 479.4898 Tm (Implemented login, password recovery and role-based access control for a student information system and) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 466.2898 Tm (extended the administrator dashboard.) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 444.0898 Tm (Indian Oil Corporation Limited, Guwahati Refinery) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 469.1321 444.0898 Tm (Jul 2023 \226 Aug 2023) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F3 10 Tf 12 TL ET
+BT 1 0 0 1 39 430.5898 Tm (Software Developer Intern) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 9.7 Tf 11.64 TL ET
+BT 1 0 0 1 480.2664 430.5898 Tm (Guwahati, Assam) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 416.5898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 416.5898 Tm (Automated Zoom meeting scheduling in Python and used Selenium to verify the workflow, reducing repetitive) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 403.3898 Tm (manual checks for the refinery's digital systems team.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 39 373.1898 Tm (Projects) Tj T* ET
+.580392 .713725 .780392 RG
+.5 w
+n 39 369.1898 m 556.2756 369.1898 l S
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 355.1898 Tm (Xtract | Research Paper Recommendation System) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 424.7956 355.1898 Tm (Python, FastAPI, FAISS, React) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 341.6898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 341.6898 Tm (Indexed 5,000+ papers in FAISS using SBERT embeddings and ranked matches by cosine similarity.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 326.4898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 326.4898 Tm (Built a REST API with FastAPI for paper retrieval, connected it to a React interface and deployed the) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 313.2898 Tm (application on Hugging Face Spaces.) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 291.0898 Tm (BenchPress | Distributed Database Benchmarking) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 384.6866 291.0898 Tm (PySpark, MySQL, MongoDB, Cassandra) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 277.5898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 277.5898 Tm (Built a PySpark ETL pipeline to denormalize 1 GB of TPC-H data from MySQL into MongoDB and Cassandra.) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 264.3898 Tm (Resolved ingestion failures caused by BSON size limits and Cassandra batch timeouts.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 249.1898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 249.1898 Tm (Automated 15 analytical queries in JMeter and built an HTML dashboard in Python to compare results.) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 235.9898 Tm (Cassandra reads were 11 times faster than MongoDB reads in this benchmark.) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 213.7898 Tm (Multithreaded HTTP Proxy with LRU Caching) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 378.8536 213.7898 Tm (C, POSIX threads, sockets, ApacheBench) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 200.2898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 200.2898 Tm (Used POSIX threads and semaphores to handle up to 400 simultaneous client connections. Tested the proxy) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 187.0898 Tm (under concurrent load with ApacheBench.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 41 171.8898 Tm (\177) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 171.8898 Tm (Fixed race conditions by protecting the shared LRU cache with a mutex and eliminated resource leaks by) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 52 158.6898 Tm (closing sockets after use.) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 39 128.4898 Tm (Education) Tj T* ET
+.580392 .713725 .780392 RG
+.5 w
+n 39 124.4898 m 556.2756 124.4898 l S
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 110.4898 Tm (National Institute of Technology Delhi) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 455.9366 110.4898 Tm (2025 \226 2027 \(expected\)) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 39 96.98976 Tm (M.Tech in Computer Science and Engineering) Tj T* ET
+.078431 .180392 .313725 rg
+BT /F2 10.7 Tf 12.84 TL ET
+BT 1 0 0 1 39 79.98976 Tm (Central Institute of Technology Kokrajhar) Tj T* ET
+.086275 .356863 .509804 rg
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 503.4556 79.98976 Tm (2020 \226 2024) Tj T* ET
+.129412 .188235 .262745 rg
+BT /F1 10.3 Tf 12.36 TL ET
+BT 1 0 0 1 39 66.48976 Tm (B.Tech in Computer Science and Engineering) Tj T* ET
+ 
+
+endstream
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000000066 00000 n 
+0000000173 00000 n 
+0000000285 00000 n 
+0000000305 00000 n 
+0000000482 00000 n 
+0000000660 00000 n 
+0000000848 00000 n 
+0000000963 00000 n 
+0000001198 00000 n 
+0000001268 00000 n 
+0000001546 00000 n 
+0000001606 00000 n 
+trailer
+<< /Size 14 /Root 10 0 R /Info 11 0 R >>
+startxref
+11690
+%%EOF
